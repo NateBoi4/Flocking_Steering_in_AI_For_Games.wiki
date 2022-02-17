@@ -1,1 +1,1 @@
-Watch a video demonstration of Flocking with Obstacle Avoidance here:
+Watch a video demonstration of Flocking with Obstacle Avoidance here: [Flocking with Obstacle Avoidance](https://youtu.be/cac7xZb-07A)
